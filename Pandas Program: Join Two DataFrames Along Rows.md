@@ -1,25 +1,33 @@
-# 🧪 Pandas Program: Join Two DataFrames Along Rows
+# Pandas Program: Create and Display a DataFrame with Custom Index Labels
 
-## 🎯 AIM
+## 🎯 Aim
 
-To write a Python program using Pandas to **join two DataFrames along rows** (row-wise concatenation) and assign all data to a new DataFrame.
+To create and display a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
 
 ---
 
-## 🧠 ALGORITHM
+## 🧠 Algorithm
 
-1. **Import Libraries**: Import the `pandas` library.
-2. **Create First DataFrame**: Use a dictionary to create `student_data1`.
-3. **Create Second DataFrame**: Use another dictionary to create `student_data2`.
-4. **Concatenate DataFrames**: Use `pd.concat()` with `axis=0` to concatenate both DataFrames row-wise.
-5. **Display Result**: Print the new combined DataFrame.
+1. **Import Libraries**: Import the required libraries – `pandas` and `numpy`.
+2. **Create Dictionary**: Define a dictionary `exam_data` with keys: `'name'`, `'score'`, `'attempts'`, and `'qualify'`.
+3. **Index Labels**: Create a list of custom index labels called `labels`.
+4. **Create DataFrame**: Use `pd.DataFrame()` to create the DataFrame by passing the dictionary and index labels.
+5. **Display Output**: Display the DataFrame using `print()` or by simply calling the DataFrame variable.
 
 ---
 
 ## 💻 Program
-
-Add code here
-
+```
+import numpy as np
+import pandas as pd
+exam_data=eval(input())
+lab=np.array(eval(input()))
+df=pd.DataFrame(exam_data,index=lab)
+print(df)
+```
 ## Output
+<img width="948" height="246" alt="image" src="https://github.com/user-attachments/assets/c10a3f8d-0ed2-42ec-b8be-c6bf5237b33f" />
 
 ## Result
+Thus, the program to create and display a Pandas DataFrame with custom index labels was executed successfully.
+
